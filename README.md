@@ -1,5 +1,11 @@
 # ROS 2 Differential-Drive Robot Description
 
+## Review the project
+
+**Inspect the robot model in RViz.** Use the ROS 2 Jazzy setup below and launch the model. Check the chassis, wheel and sensor frames in RViz and use the TF check to confirm their relationships.
+
+[Xacro model](urdf/) · [Launch file](launch/) · [RViz configuration](rviz/)
+
 **Project 4 · ROS 2 Jazzy · URDF/Xacro · TF · RViz**
 
 A reusable `robot_description` package for a basic differential-drive platform: a box chassis, two rotating wheels, a fixed spherical caster, and a LiDAR housing. One launch command expands Xacro, starts the joint-state GUI, publishes transforms, and opens RViz with a saved configuration.
